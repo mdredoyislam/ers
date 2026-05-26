@@ -29,7 +29,7 @@ Follow these instructions to run the project locally on your machine:
    Clone this project inside your XAMPP `htdocs` folder (typically `C:\xampp\htdocs\` or `D:\XAMPP\htdocs\`).
    ```bash
    cd path/to/xampp/htdocs
-   git clone <your-repository-url> EventRegistrationSystem
+   git clone <https://github.com/mdredoyislam/ers> EventRegistrationSystem
    ```
 
 3. **Database Configuration:**
